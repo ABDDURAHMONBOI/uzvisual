@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"uzvisual","version":"1.0.0","name":"UzVisual","description":"HUD va visual effektlar",
+"environment":"client","entrypoints":{"client":["uz.visual.UzVisual"]},
+"depends":{"fabricloader":">=0.18.0","minecraft":"1.21.11","fabric-api":"*","java":">=21"}}
